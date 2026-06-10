@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السيرة الذاتية - مشروع ويب</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand animate__animated animate__fadeIn" href="index.html">مشروع ويب</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">السيرة الذاتية</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog.html">المدونة</a></li>
+                        <li class="nav-item"><a class="nav-link" href="store.html">المتجر</a></li>
+                        <li class="nav-item"><a class="nav-link" href="calculator.html">الحاسبة</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                    <div class="d-flex flex-row align-items-center action-icons-container mt-3 mt-lg-0 pe-3 pe-lg-0">
+                        <div class="text-white position-relative" style="margin-left: 20px;">
+                            <i class="fas fa-shopping-cart fs-4"></i>
+                            <span class="position-absolute top-0 start-0 translate-middle badge rounded-pill bg-danger" id="cart-counter">
+                                0
+                            </span>
+                        </div>
+                        <button id="theme-toggle" class="btn btn-link nav-link p-0 m-0" aria-label="Toggle Dark Mode"><i class="fas fa-moon text-white"></i></button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5 flex-grow-1">
+        <section class="row align-items-center mb-5 animate__animated animate__fadeIn">
+            <div class="col-md-4 text-center mb-4 mb-md-0">
+                <img src="https://images.unsplash.com/photo-1511367461989-f85a21fda167?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Profile Photo" class="profile-photo mb-3">
+                <h2 class="h4">أيهم نجيب</h2>
+                <p class="text-muted">مهندس برمجيات | Full-Stack Developer</p>
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="col-md-8">
+                <p class="lead mb-4" style="line-height: 1.8;">
+                    مهندس برمجيات خريج الجامعات التركية (2022 - 2026). متخصص في بناء وتطوير أنظمة الويب الشاملة (Full-Stack) باستخدام تقنيات حديثة وقوية وعلى رأسها <strong class="text-primary">Laravel</strong> و <strong class="text-primary">React</strong>. شغوف بكتابة أكواد نظيفة (Clean Code) وتصميم واجهات مستخدم تفاعلية وعالية الأداء.
+                </p>
+                <a href="contact.html" class="btn btn-primary btn-lg mt-3">تواصل معي <i class="fas fa-paper-plane ms-2"></i></a>
+            </div>
+        </section>
+
+        <section class="animate__animated animate__fadeIn" style="animation-delay: 0.2s;">
+            <h3 class="mb-4 text-center border-bottom pb-2 border-primary d-inline-block mx-auto">أحدث المشاريع</h3>
+            <div class="row g-4 text-center text-md-start">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary"><i class="fas fa-blog me-2"></i> مدونة تقنية</h5>
+                            <p class="card-text">مدونة تفاعلية لعرض المقالات التقنية مع ميزات متقدمة.</p>
+                            <a href="blog.html" class="btn btn-outline-primary btn-sm">عرض المشروع</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary"><i class="fas fa-shopping-cart me-2"></i> متجر إلكتروني</h5>
+                            <p class="card-text">واجهة متجر إلكتروني متكاملة مع نظام عربة التسوق.</p>
+                            <a href="store.html" class="btn btn-outline-primary btn-sm">عرض المشروع</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary"><i class="fas fa-calculator me-2"></i> حاسبة ذكية</h5>
+                            <p class="card-text">تطبيق حاسبة ويب بتصميم عصري وأداء سريع.</p>
+                            <a href="calculator.html" class="btn btn-outline-primary btn-sm">عرض المشروع</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-white text-center py-4 mt-auto">
+        <div class="container">
+            <p class="mb-0">حقوق النشر &copy; 2026 - تم بناء هذا المشروع لغرض التقييم</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
